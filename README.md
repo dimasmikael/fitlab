@@ -63,7 +63,7 @@ flowchart LR
     Backend --> Pag[Pagamentos: Mercado Pago]
     Backend --> Push[Notificações push]
     Push --> App
-    Backend -.em desenvolvimento.-> IA[Provedores de IA]
+    Backend -.-> IA["Provedores de IA (em desenvolvimento)"]
 ```
 
 ## Desafios que resolvi
