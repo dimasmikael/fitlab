@@ -149,6 +149,8 @@ O código Dart é coberto pelo analisador do Flutter e pelas checagens de endure
 
 ### Práticas
 
+Já escritas no pipeline que está em revisão:
+
 - Actions fixadas por hash, não por tag.
 - Cada job pede só a permissão de que precisa.
 - Lockfile congelado: o build usa exatamente as versões registradas.
